@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="RetryWithListenerSuite">
+    <listeners>
+        <listener class-name="listeners.CustomListener"/>
+    </listeners>
+    <test name="RetryTests">
+        <classes>
+            <class name="Testng.RetryTestDemo"/>
+        </classes>
+    </test>
+</suite>

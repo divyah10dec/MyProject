@@ -1,0 +1,25 @@
+node {
+    stage('Checkout') {
+        echo "Checking out source code..."
+        checkout scm
+    }
+
+    stage('Build') {
+        echo "Building project using Maven..."
+        // On Windows, use 'bat' instead of 'sh'
+        bat 'mvn clean package -DskipTests'
+    }
+
+    stage('Test') {
+        echo "Running unit tests..."
+        bat 'mvn test'
+        junit '**/target/surefire-reports/*.xml'
+    }
+
+    stage('Deploy') {
+        echo "Deploying application..."
+        // Example: run WAR file after build
+        // Adjust for your setup (e.g., copy to Tomcat)
+        bat 'java -jar target/yourapp.war'
+    }
+}

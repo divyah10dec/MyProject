@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Calculator suite" parallel="methods" thread-count="3">
+    <listeners>
+        <listener class-name="listeners.TestListener"></listener>
+    </listeners>
+
+    <test name="AllTests">
+        <groups>
+            <run>
+                <include name="sanity"/>
+                <!-- comment out include/exclude to change run -->
+            </run>
+        </groups>
+
+        <classes>
+            <class name="WebservicesFunctional.CalculatorTest"/>
+        </classes>
+    </test>
+</suite>

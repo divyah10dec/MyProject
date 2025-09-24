@@ -1,0 +1,12 @@
+<suite name="RegressionSuite">
+    <test name="RegressionTests">
+        <groups>
+            <run>
+                <include name="Regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="Testng.GroupedTests"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,16 @@
+[STARTING SUITE] seleniumtestngpractice
+[STARTED] Test: validateAllLinks
+[FAILED] Test: validateAllLinks | Reason: java.lang.AssertionError: Broken link found: http://the-internet.herokuapp.com/status_codes/500 | Response code: 500 expected [true] but found [false]
+[FINISHED SUITE] seleniumtestngpractice
+[STARTING SUITE] RetryTests
+[STARTED] Test: test1_pass
+[PASSED] Test: test1_pass
+[STARTED] Test: test2_fail
+[SKIPPED] Test: test2_fail
+[STARTED] Test: test2_fail
+[FAILED] Test: test2_fail | Reason: java.lang.AssertionError: Intentional Failure for Test 2 expected [true] but found [false]
+[STARTED] Test: test3_passOnRetry
+[SKIPPED] Test: test3_passOnRetry
+[STARTED] Test: test3_passOnRetry
+[PASSED] Test: test3_passOnRetry
+[FINISHED SUITE] RetryTests

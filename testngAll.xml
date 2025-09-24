@@ -1,0 +1,12 @@
+<suite name="NonRegressionSuite">
+    <test name="NonRegressionTests">
+        <groups>
+            <run>
+                <exclude name="Regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="Testng.GroupedTests"/>
+        </classes>
+    </test>
+</suite>
